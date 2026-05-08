@@ -1,53 +1,53 @@
-# Code Examples: Architectural Patterns
+# Exemplos de Código: Padrões Arquiteturais
 
-This repository contains examples of different architectural and design patterns implemented in TypeScript and Python.
+Este repositório contém exemplos de diferentes padrões de projeto e arquitetura implementados em TypeScript e Python.
 
-## Prerequisites
+## Pré-requisitos
 
-To run these examples, you will need the following installed on your machine:
-- [Node.js](https://nodejs.org/) (for running TypeScript files)
-- [Python 3](https://www.python.org/) (for running Python files)
+Para rodar estes exemplos, você precisará ter os seguintes itens instalados na sua máquina:
+- [Node.js](https://nodejs.org/) (para rodar os arquivos TypeScript)
+- [Python 3](https://www.python.org/) (para rodar os arquivos Python)
 
-## Setup
+## Configuração
 
-### 1. TypeScript Setup (Node.js)
-The TypeScript files can be run directly using `ts-node`. You can install it globally or run it via `npx`.
+### 1. Configuração do TypeScript (Node.js)
+Os arquivos TypeScript podem ser executados diretamente usando o `ts-node`. Você pode instalá-lo globalmente ou executá-lo via `npx`.
 
-To make sure you have the required packages, you can install `ts-node` and `typescript` globally (optional):
+Para garantir que você tenha os pacotes necessários, você pode instalar o `ts-node` e o `typescript` globalmente (opcional):
 ```bash
 npm install -g ts-node typescript
 ```
 
-### 2. Python Setup
-No additional setup is required for the Python file as it only uses standard libraries and no external dependencies. 
+### 2. Configuração do Python
+Nenhuma configuração adicional é necessária para o arquivo Python, pois ele utiliza apenas bibliotecas padrão e não possui dependências externas.
 
-## How to Run
+## Como Executar
 
-### CQRS Pattern Example
-File: `cqrs_example.ts`
-This file demonstrates the Command Query Responsibility Segregation (CQRS) pattern.
+### Exemplo do Padrão CQRS
+Arquivo: `cqrs_example.ts`
+Este arquivo demonstra o padrão Command Query Responsibility Segregation (CQRS).
 
-Run with:
+Execute com:
 ```bash
 npx ts-node cqrs_example.ts
 ```
 
-### Repository Pattern Example
-File: `repository_example.ts`
-This file demonstrates the Repository pattern, abstracting database interactions.
+### Exemplo do Padrão Repository
+Arquivo: `repository_example.ts`
+Este arquivo demonstra o padrão Repository, abstraindo as interações com o banco de dados.
 
-Run with:
+Execute com:
 ```bash
 npx ts-node repository_example.ts
 ```
 
-### Data Mapper Pattern Example
-File: `data_mapper_example.py`
-This file demonstrates the Data Mapper pattern, mapping database rows to domain objects.
+### Exemplo do Padrão Data Mapper
+Arquivo: `data_mapper_example.py`
+Este arquivo demonstra o padrão Data Mapper, mapeando linhas do banco de dados para objetos de domínio.
 
-Run with:
+Execute com:
 ```bash
 python3 data_mapper_example.py
 ```
 
-> **Note:** These files are structural examples intended for educational purposes. Running them might not produce console outputs unless you add specific `console.log()` or `print()` statements to instantiate the classes and test their methods.
+> **Nota:** Estes arquivos são exemplos estruturais com propósitos educacionais. Executá-los pode não produzir saídas no console, a menos que você adicione declarações `console.log()` ou `print()` específicas para instanciar as classes e testar seus métodos.
